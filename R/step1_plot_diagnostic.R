@@ -7,6 +7,8 @@
 #' Change the type of Residuals assessed.
 #' Plots created are: Residuals Histogram, QQ Plot of Residuals, Observed Vs Predicted results, Residuals
 #'  Vs Predicted results and Residuals By Time.
+#' The function detects whether validation data is present in the SB object and displays
+#'  validation data only in the latter three plots (Observed_V_Predicted, Residuals_V_Predicted, Residuals_By_Time).
 #'
 #' @param step1_down_object The fit object from the step1_down function (required).
 #' @param bins The number of bins in the Histogram plot (default 7).
