@@ -25,6 +25,8 @@ residual diagnostic plots, assess the quality of fit and search for anomalies.
 Change the type of Residuals assessed.
 Plots created are: Residuals Histogram, QQ Plot of Residuals, Observed Vs Predicted results, Residuals
 Vs Predicted results and Residuals By Time.
+The function detects whether validation data is present in the SB object and displays
+validation data only in the latter three plots (Observed_V_Predicted, Residuals_V_Predicted, Residuals_By_Time).
 }
 \examples{
 #load antigenicity data
